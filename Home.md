@@ -1,4 +1,4 @@
-Welcome to the cc-trusted-api wiki!
+Welcome to the evidence-api wiki!
 
 ## Overview
 
