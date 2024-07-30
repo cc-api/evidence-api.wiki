@@ -2,7 +2,7 @@ Welcome to the cc-trusted-api wiki!
 
 ## Overview
 
-`CC Trusted API` is designed to access trust measurements **across different TEEs**
+`Evidence API` is designed to access trust measurements **across different TEEs**
 like Intel TDX, AMD SEV etc.
 
 <img src="https://github.com/cc-api/.github/blob/main/profile/TEEs.png" width="800" height="350">
