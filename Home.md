@@ -11,7 +11,7 @@ like Intel TDX, AMD SEV etc.
 **different frameworks** like confidential VM,
 [confidential cluster](https://github.com/edgelesssys/constellation), [confidential container](https://github.com/confidential-containers) etc.
 
-<img src="https://github.com/cc-api/.github/blob/main/profile/ccnp_deployment.png" width="800" height="350">
+<img src="https://github.com/cc-api/.github/blob/main/profile/multiple-deployment-flavors.png" width="800" height="350">
 
 _NOTE: Please refer to https://www.redhat.com/en/blog/confidential-computing-use-cases._
 
