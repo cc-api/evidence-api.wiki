@@ -28,6 +28,7 @@ Computing Base (TCB), the definition and structure of integrity measurement regi
 event log follows the below specifications.
 
 <img src="https://github.com/cc-api/evidence-api/blob/main/docs/evidence-api-usage.png" width="1000" height="450">
+
 | TCB | Measured By | Specification |
 | --- | -------- | ------------- |
 | Initial TEE | Trusted Security Manager (TSM), such as Intel TDX module, SEV secure processor | Vendor Specification such as [Intel TDX Module 1.5 ABI Specification](https://cdrdv2.intel.com/v1/dl/getContent/733579) |
